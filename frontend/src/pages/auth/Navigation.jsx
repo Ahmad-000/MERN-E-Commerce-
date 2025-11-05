@@ -142,7 +142,7 @@ const [logoutApiCall] = useLogoutMutation();
                 </li>
                 <li>
                   <Link
-                    to="/admin/productlist"
+                    to="/admin/allproductslist"
                     className="block px-4 py-2 hover:bg-gray-100"
                   >
                     Products

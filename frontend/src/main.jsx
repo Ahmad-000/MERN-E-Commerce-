@@ -21,6 +21,9 @@ import Profile from "./pages/User/Profile";
 import AdminRoute from "./pages/admin/AdminRoute";
 import UserList from "./pages/admin/UserList";
 import CategoryList from "./pages/admin/CategoryList";
+import ProductList from "./pages/admin/ProductList";
+import ProductUpdate from "./pages/admin/ProductUpdate";
+import AllProducts from "./pages/admin/AllProducts";
 
 const router = createBrowserRouter(
   createRoutesFromElements(
@@ -36,6 +39,9 @@ const router = createBrowserRouter(
       <Route path="/admin" element={<AdminRoute />}>
         <Route path="userlist" element={<UserList />} />
         <Route path="categorylist" element={<CategoryList />} />
+        <Route path="createproduct" element={<ProductList />} />
+        <Route path="allproductslist" element={<AllProducts />} />
+        <Route path="product/update/:_id" element={<ProductUpdate />} />
       </Route>
     </Route>
   )
